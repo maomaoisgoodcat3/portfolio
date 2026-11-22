@@ -6,6 +6,8 @@ The project is a monorepo with a Next.js and TypeScript frontend and a FastAPI b
 
 ## User Background
 
+![Public user interface](docs/images/user_background.png)
+
 The public interface presents the owner's profile and portfolio content in a clean, dark, high-contrast layout.
 
 - Displays an avatar and personal identity in a fixed sidebar.
@@ -16,6 +18,8 @@ The public interface presents the owner's profile and portfolio content in a cle
 
 ## Login
 
+![Administrator login](docs/images/login.png)
+
 The administration area has a dedicated sign-in page for the administrator. There is no public account registration flow.
 
 - Accepts the administrator email and password.
@@ -25,6 +29,8 @@ The administration area has a dedicated sign-in page for the administrator. Ther
 
 ## Login TOTP
 
+![Microsoft Authenticator TOTP verification](docs/images/login_topt.png)
+
 Administrators complete login with an additional verification code.
 
 - The TOTP field accepts a Microsoft Authenticator code or a recovery code.
@@ -33,6 +39,8 @@ Administrators complete login with an additional verification code.
 - The verification step protects the administrative dashboard from password-only access.
 
 ## Admin Background
+
+![Administrator dashboard](docs/images/admin_background.png)
 
 The admin dashboard provides a central interface for managing portfolio content.
 
@@ -45,6 +53,8 @@ The admin dashboard provides a central interface for managing portfolio content.
 
 ## List Box
 
+![Content block list](docs/images/list_box.png)
+
 The block list gives the administrator a complete overview of the content structure.
 
 - Displays every block in its configured position.
@@ -56,6 +66,8 @@ The block list gives the administrator a complete overview of the content struct
 
 ## Edit Box
 
+![Content block editor](docs/images/edit_box.png)
+
 Each block can be edited through a dedicated panel.
 
 - Displays the block type, title, tags, and visibility.
@@ -66,6 +78,8 @@ Each block can be edited through a dedicated panel.
 - Includes advanced JSON editing for custom configuration.
 
 ## Chatbox Control
+
+![Chatbox monitoring panel](docs/images/chatbox_control.png)
 
 The chatbot control panel lets the administrator monitor agent usage and errors.
 
